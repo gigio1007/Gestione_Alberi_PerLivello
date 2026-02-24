@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Gestione_Alberi_PerLivello/Gestione_Alberi_PerLivello.csproj" />
+  <Project Path="MyLibrary/MyLibrary.csproj" />
+</Solution>
